@@ -10,6 +10,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://monica-60-seconds.vercel.app"),
   title: "60 SECONDS | The Year That Almost Slipped Away",
 
   description:
@@ -51,14 +52,7 @@ export const metadata: Metadata = {
     locale: "en_NG",
     type: "website",
 
-    images: [
-      {
-        url: "/brand/social-preview.png",
-        width: 1200,
-        height: 630,
-        alt: "60 Seconds — The Year That Almost Slipped Away",
-      },
-    ],
+    
   },
 
   twitter: {
@@ -67,7 +61,7 @@ export const metadata: Metadata = {
     description:
       "Five years of hard work. Twenty minutes of uncertainty. One minute that changed everything.",
     creator: "@uzor_of_defi",
-    images: ["/brand/social-preview.png"],
+images: ["/opengraph-image"],
   },
 };
 
